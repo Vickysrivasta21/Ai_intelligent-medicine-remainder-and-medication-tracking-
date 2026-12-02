@@ -75,3 +75,11 @@ docker compose up -d
 
 ---
 *Architectural diagram available at [docs/pillsync_architecture_diagram.png](docs/pillsync_architecture_diagram.png).*
+
+---
+
+## 😂 Final Words
+
+**Grodd bhar denge, mistri maan jayega!** 🧱😂
+
+*Because every great project needs a little jugaad!*
