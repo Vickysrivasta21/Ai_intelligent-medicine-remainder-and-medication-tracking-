@@ -80,6 +80,6 @@ docker compose up -d
 
 ## 😂 Final Words
 
-**Grodd bhar denge, mistri maan jayega!** 🧱😂
+**Grout bhar denge, mistri maan jaaao!** 🧱😂
 
 *Because every great project needs a little jugaad!*
